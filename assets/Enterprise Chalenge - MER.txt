@@ -1,0 +1,67 @@
+Enterprise Chalenge 
+
+- MER
+
+Uma Empresa tem vários Departamentos 1:N
+Um Departamento tem várias Máquinas 1:N
+Uma Máquina tem vários sensores 1:N
+Um Sensor tem várias leituras 1:N
+
+- EXEMPLO DE USO:
+
+Um gerente de manutenção na fábrica A, responsável pelo Departamento de Produção, utiliza o sistema para monitorar o consumo de energia de um dos seus equipamentos mais críticos, a Máquina de Estamparia.
+
+Ao longo do dia, o Sensor instalado na Máquina realiza Leituras a cada 10 segundos, registrando o consumo de energia em tempo real. O sistema capta esses dados, que são armazenados no banco de dados.
+
+O objetivo do gerente é identificar picos de consumo inesperados que possam ultrapassar o limite contratual com a distribuidora. Ele acessa a interface do sistema para ver um gráfico que mostra a média de consumo da Máquina nas últimas 24 horas, juntamente com o limite de consumo estabelecido para aquele Departamento.
+
+O sistema, com base nas Leituras contínuas, projeta o consumo total de energia para o final do dia. Ao perceber que o consumo projetado está se aproximando perigosamente do limite, o sistema envia um alerta automático ao gerente. Isso permite que ele tome uma atitude preventiva, como desligar momentaneamente a Máquina ou ajustar sua produção, para evitar a multa.
+
+- EXEMPLO DE RESULTADO:
+
+O sistema apresenta um painel que mostra os seguintes dados para a Máquina de Estamparia:
+
+    Consumo Atual: 500 kWh
+
+    Consumo Projetado para o Final do Dia: 1.200 kWh
+
+    Limite Contratual do Departamento: 1.100 kWh
+
+    Status de Alerta: ALTO RISCO (em vermelho)
+
+    Pico de Energia Recente: 720 kWh às 14:30
+
+O gerente visualiza um gráfico de linha que mostra:
+
+    Uma linha azul contínua, representando o consumo acumulado da Máquina ao longo do dia.
+
+    Uma linha vermelha tracejada, indicando o limite de consumo estabelecido.
+
+O gráfico exibe um pico acentuado na linha azul às 14:30, que corresponde ao Pico de Energia Recente de 720 kWh.
+
+- DADOS A SEREM ANALISADOS:
+
+O sistema precisa analisar e correlacionar os dados das seguintes entidades para funcionar corretamente:
+
+    Empresa: O limite de consumo total para a empresa.
+
+    Departamento: O limite de consumo alocado para cada departamento. É a primeira granularidade de controle.
+
+    Máquina: O consumo individual de cada máquina.
+
+    Sensor: As leituras de consumo em tempo real.
+
+    Leituras: A série temporal de dados brutos que o sistema processa.
+
+A análise não se restringe apenas às leituras atuais. É necessário:
+
+    Comparação: Comparar o consumo atual de cada Máquina com o consumo médio histórico para identificar anomalias ou picos.
+
+    Projeção: Utilizar as Leituras coletadas até o momento para projetar o consumo total de cada Departamento e da Empresa para o final do período de medição (ex: fim do dia, do mês).
+
+    Alertas: Disparar alertas quando a projeção de consumo de um Departamento ou da Empresa estiver se aproximando do limite contratual, antes que a multa seja aplicada.
+
+
+Link do vídeo:
+
+https://youtu.be/77r9PRr9TO0

@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="MODELO DE DADOS DER" id="F3B8C0BC-1A76-3A76-F4E3-1C94851A1BF1" version="3.5">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 17:46:47 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>F3B8C0BC-1A76-3A76-F4E3-1C94851A1BF1</designId>
+</OSDM_Design>

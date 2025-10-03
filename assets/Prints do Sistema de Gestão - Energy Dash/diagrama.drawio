@@ -1,0 +1,65 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="EnergyDash" name="Arquitetura Integrada">
+    <mxGraphModel dx="1434" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Origem ESP32 -->
+        <mxCell id="esp32" value="ESP32 / Simulação (Wokwi)" style="shape=ellipse;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="80" y="160" width="160" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Transporte -->
+        <mxCell id="transporte" value="Transporte (MQTT / HTTP / Serial)" style="shape=parallelogram;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="300" y="160" width="220" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- ETL -->
+        <mxCell id="etl" value="ETL / Ingest (ingest.py)" style="shape=process;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="580" y="160" width="200" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Banco de dados -->
+        <mxCell id="db" value="Banco Relacional (SQLite / Postgres)&#xa;Tabelas: users, motor_readings" style="shape=cylinder;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="840" y="140" width="200" height="120" as="geometry" />
+        </mxCell>
+        
+        <!-- ML -->
+        <mxCell id="ml" value="Bloco ML (predict.py)&#xa;- Forecast Linear&#xa;- Métrica: MAE" style="shape=hexagon;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="1120" y="160" width="200" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Dashboard -->
+        <mxCell id="dashboard" value="Dashboard Flask / Plotly&#xa;- Gráficos&#xa;- KPIs" style="shape=rectangle;rounded=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="1380" y="120" width="220" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Alertas -->
+        <mxCell id="alertas" value="Alertas&#xa;- Banner no dashboard&#xa;- Log / Email fictício" style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="1380" y="220" width="220" height="100" as="geometry" />
+        </mxCell>
+        
+        <!-- Setas -->
+        <mxCell id="edge1" style="endArrow=block;" edge="1" parent="1" source="esp32" target="transporte">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" style="endArrow=block;" edge="1" parent="1" source="transporte" target="etl">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" style="endArrow=block;" edge="1" parent="1" source="etl" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" style="endArrow=block;" edge="1" parent="1" source="db" target="ml">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" style="endArrow=block;" edge="1" parent="1" source="ml" target="dashboard">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" style="endArrow=block;" edge="1" parent="1" source="ml" target="alertas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

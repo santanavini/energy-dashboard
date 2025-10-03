@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_7" directorySegmentName="seg_0" id="44A37781-97CF-1123-4D89-45398CD872BF">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 20:08:19 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<sourcePk>82021194-3BB2-F7DC-CCA5-3C6C757BAA3F</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A9A7ED56-6DE1-588C-5FC2-42F8E33D9F39</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>6FE4A764-4421-6B06-FFA7-41FA358BC7CA</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

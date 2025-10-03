@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DB3A40B8-B432-FF0C-0FD8-850DC1BEDE81" containerWithKeyObject="355BF87E-8E69-1BB6-E4D3-01B02D34CBF0" localFKIndex="0169FCAF-9B46-A077-8EC8-A6118151807B" name="FK_TBL_MQN_TBL_DPT">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>44A37781-97CF-1123-4D89-45398CD872BF</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<referredTableLongName>TBL_DEPARTAMENTOS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>4A966F19-BB8D-1938-29CD-07DAC8B5A2B3</referredTableID>
+<keyObject>CDB588B0-5DDA-8F64-3B4E-BA3299918F12</keyObject>
+<referredKeyID>CDB588B0-5DDA-8F64-3B4E-BA3299918F12</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_departamento</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

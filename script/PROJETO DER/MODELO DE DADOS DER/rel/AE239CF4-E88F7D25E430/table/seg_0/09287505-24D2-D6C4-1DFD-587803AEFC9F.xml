@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="09287505-24D2-D6C4-1DFD-587803AEFC9F" name="TBLE_LEITURAS">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>100F966F-4FB0-8FAA-A295-05707B6D42BE</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_leitura" id="5F758414-D87B-FF18-010B-13B1B530C866">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>2429B055-2717-6BDD-1116-679D582F373A</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_leitura" id="BD8330C2-311E-21CF-5AD0-C3CE18FD1480">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>0743E5B5-2701-F80C-0F35-108535302EBF</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT047</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sensor_um" id="FE58353C-C7E1-32C6-28BB-C5B595E5372D">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>EC90F6C4-4EF0-FF07-B51F-972727E2EF72</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sensor_dois" id="01351728-05CB-4CC5-89FA-EDF91D16EB9E">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>A0DE856C-8410-3018-C804-E84B62F23282</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sensor_tres" id="1924DD62-257C-E698-2A5C-AD68C5C8EA85">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>88B4F34C-D3F5-1341-8874-4DDE46F19C4B</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="total" id="B644FEA7-4AAF-00B7-8113-0A0D1B90E6AF">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>5BC69631-8390-37EB-6E66-438B1E880B27</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_maquina" id="EB1B6961-E09C-5A66-8B48-BCFEA4AF2D7B">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>0B2FA8AF-08C9-5BA3-A435-6534529D251D</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EA570C3A-E70D-2948-E476-E81DD7231C3F" referredColumn="F2B8FEEC-FEA0-43B0-F290-170552A6E76A"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="465C3243-EB2C-EBBA-3DC0-EEFF5C1D2FCF" name="PK_TBLE_LEITURAS">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>88BB6333-DB15-8C1D-E20D-6556CE54D9AF</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5F758414-D87B-FF18-010B-13B1B530C866"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="16EA73C9-1D20-66AB-2D58-6BDC21A751FC" name="FK_LEIT_TBL_MQN">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>C8EFFAC7-65B4-7CB2-4506-7C02036787DB</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EB1B6961-E09C-5A66-8B48-BCFEA4AF2D7B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="EA570C3A-E70D-2948-E476-E81DD7231C3F" containerWithKeyObject="09287505-24D2-D6C4-1DFD-587803AEFC9F" localFKIndex="16EA73C9-1D20-66AB-2D58-6BDC21A751FC" name="FK_LEIT_TBL_MQN">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>C8EFFAC7-65B4-7CB2-4506-7C02036787DB</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<referredTableLongName>TBL_MAQUINAS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>355BF87E-8E69-1BB6-E4D3-01B02D34CBF0</referredTableID>
+<keyObject>FC5FA420-9BF8-019B-DA4C-62B0EA79FEDC</keyObject>
+<referredKeyID>FC5FA420-9BF8-019B-DA4C-62B0EA79FEDC</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_maquina</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

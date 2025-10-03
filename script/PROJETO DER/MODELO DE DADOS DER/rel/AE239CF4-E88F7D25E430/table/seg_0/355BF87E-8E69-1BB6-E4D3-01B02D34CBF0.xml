@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="355BF87E-8E69-1BB6-E4D3-01B02D34CBF0" name="TBL_MAQUINAS">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>6FE4A764-4421-6B06-FFA7-41FA358BC7CA</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_maquina" id="F2B8FEEC-FEA0-43B0-F290-170552A6E76A">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>4E6F17AB-F4BC-1FBC-2CA5-6825CB527D68</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="name_maquina" id="907AAEF7-335C-80C3-2347-AF4D1E82F3C2">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>04C9D7B6-BA43-50E4-8E19-FF5A61E845ED</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="consumo_maquina" id="0872725B-FC80-3FBE-B7E1-B60AEDCD908E">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>CEA72E05-6A4C-1DC1-527A-71CF8E516369</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="d_departamento" id="25840C7A-D632-2B20-22E3-C12798C80DBB">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>EF7FFB48-9851-82C9-8A26-CAA041A34554</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DB3A40B8-B432-FF0C-0FD8-850DC1BEDE81" referredColumn="FB4B186C-2B81-51B9-8ADF-47A5F8CDCB02"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FC5FA420-9BF8-019B-DA4C-62B0EA79FEDC" name="PK_TBL_MAQUINAS">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>D0FAAFC4-49FE-8B23-14E3-64E023487E0F</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F2B8FEEC-FEA0-43B0-F290-170552A6E76A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="24324B89-19FF-24DC-4ECB-448C71678AF4" name="UN_MQN_NOME">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:32:05 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="907AAEF7-335C-80C3-2347-AF4D1E82F3C2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0169FCAF-9B46-A077-8EC8-A6118151807B" name="FK_TBL_MQN_TBL_DPT">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>44A37781-97CF-1123-4D89-45398CD872BF</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="25840C7A-D632-2B20-22E3-C12798C80DBB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

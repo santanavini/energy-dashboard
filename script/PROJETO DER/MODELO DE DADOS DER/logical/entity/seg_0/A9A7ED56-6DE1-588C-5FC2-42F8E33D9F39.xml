@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A9A7ED56-6DE1-588C-5FC2-42F8E33D9F39" name="TBL_DEPARTAMENTOS">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 19:15:11 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_departamento" id="F19F07F7-368F-991B-DF68-157DD8E5E47E">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 19:15:23 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="name_departamento" id="ADF74225-458C-B2A6-9A14-52E22318072B">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 19:17:04 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dp_lmt_consumo" id="54220703-5052-70E5-BB68-40FFD3B4BD12">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 19:23:39 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_empresa" id="A0349B67-2B07-D71A-DDF7-A3642E528EAA">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 20:06:15 UTC</createdTime>
+<generatorID>1F7495E2-7EDD-4E05-F4D6-2A23838F9D1B</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<referedAttribute>3961FE45-6EE9-9CAB-0857-19F5FADEFD4D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="82021194-3BB2-F7DC-CCA5-3C6C757BAA3F" name="TBL_DEPARTAMENTOS PK">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 19:16:08 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>F19F07F7-368F-991B-DF68-157DD8E5E47E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

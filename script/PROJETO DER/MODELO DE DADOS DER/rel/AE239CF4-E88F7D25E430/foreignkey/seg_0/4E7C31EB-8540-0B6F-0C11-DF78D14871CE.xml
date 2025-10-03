@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="4E7C31EB-8540-0B6F-0C11-DF78D14871CE" containerWithKeyObject="4A966F19-BB8D-1938-29CD-07DAC8B5A2B3" localFKIndex="1176D044-0495-4656-388D-B42FC91015F2" name="FK_TBL_DPT_TBL_EMP">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 22:16:28 UTC</createdTime>
+<generatorID>1F7495E2-7EDD-4E05-F4D6-2A23838F9D1B</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<referredTableLongName>TBL_EMPRESAS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>41C18C32-3E0D-FAD2-64E3-CD873B0C5036</referredTableID>
+<keyObject>CA219452-936E-BBBC-7F92-D56871258C3D</keyObject>
+<referredKeyID>CA219452-936E-BBBC-7F92-D56871258C3D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_empresa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

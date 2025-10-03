@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6FE4A764-4421-6B06-FFA7-41FA358BC7CA" name="TBL_MAQUINAS">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 19:45:47 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_maquina" id="4E6F17AB-F4BC-1FBC-2CA5-6825CB527D68">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 19:46:03 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="name_maquina" id="04C9D7B6-BA43-50E4-8E19-FF5A61E845ED">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 19:46:39 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="consumo_maquina" id="CEA72E05-6A4C-1DC1-527A-71CF8E516369">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 19:47:12 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_departamento" id="EF7FFB48-9851-82C9-8A26-CAA041A34554">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 20:08:19 UTC</createdTime>
+<generatorID>44A37781-97CF-1123-4D89-45398CD872BF</generatorID>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<referedAttribute>F19F07F7-368F-991B-DF68-157DD8E5E47E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D0FAAFC4-49FE-8B23-14E3-64E023487E0F" name="TBL_MAQUINAS PK">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 19:46:21 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<engineerTo>
+<item key="AE239CF4-EA35-3671-6F5E-E88F7D25E430" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>4E6F17AB-F4BC-1FBC-2CA5-6825CB527D68</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

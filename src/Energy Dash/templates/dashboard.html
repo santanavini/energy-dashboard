@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Painel de Dashboards</h2>
+
+<div class="row">
+  <div class="col-md-12">
+    {% if will_exceed %}
+      <div class="alert alert-danger">Alerta: previsão indica possível ultrapassagem do limite contratado ({{ limit_kw }} kW)</div>
+    {% else %}
+      <div class="alert alert-success">Previsão dentro do limite contratado ({{ limit_kw }} kW)</div>
+    {% endif %}
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-8">
+    <div id="consumo_div" style="height:400px;"></div>
+  </div>
+  <div class="col-md-4">
+    <div id="forecast_div" style="height:300px;"></div>
+    <div class="card mt-3 p-3">
+      <h5>Resumo Rápido</h5>
+      <p>Limite: <strong>{{ limit_kw }} kW</strong></p>
+      <p>Última leitura: <span id="last_power">calculando...</span> kW</p>
+      <a class="btn btn-sm btn-secondary" href="{{ url_for('do_ingest') }}">Ingest CSV</a>
+    </div>
+  </div>
+</div>
+
+<script>
+const timestamps = JSON.parse('{{ timestamps|safe }}');
+const powers = JSON.parse('{{ powers|safe }}');
+
+const forecast_ts = JSON.parse('{{ forecast_ts|safe }}');
+const forecast_vals = JSON.parse('{{ forecast_values|safe }}');
+
+document.getElementById('last_power').innerText = powers.length ? powers[powers.length-1].toFixed(3) : '0.0';
+
+const trace1 = { x: timestamps, y: powers, mode: 'lines+markers', name: 'Consumo (kW)'};
+const trace2 = { x: forecast_ts, y: forecast_vals, mode: 'lines+markers', name: 'Previsão', line: {dash: 'dot'}};
+const limit = parseFloat('{{ limit_kw }}');
+
+const layout = {
+  title: 'Consumo de Energia',
+  shapes: [
+    { type: 'line', x0: timestamps[0]||forecast_ts[0], x1: forecast_ts[forecast_ts.length-1], y0: limit, y1: limit, line: { color: 'red', width: 2, dash:'dash' } }
+  ],
+  yaxis: { title: 'kW' }
+};
+
+Plotly.newPlot('consumo_div', [trace1, trace2], layout);
+
+const layout2 = { title: 'Previsão (próx. períodos)', yaxis: { title: 'kW' } };
+Plotly.newPlot('forecast_div', [{ x: forecast_ts, y: forecast_vals, type: 'bar' }], layout2);
+
+</script>
+{% endblock %}

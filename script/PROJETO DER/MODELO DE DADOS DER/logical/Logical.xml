@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="4C8D3631-AD0F-F215-C5B7-B0FC807D9E9F" mainViewID="4E17FF63-4ECE-6700-111D-75B7289F3B4C">
+<createdBy>outtech</createdBy>
+<createdTime>2025-09-08 17:46:47 UTC</createdTime>
+<ownerDesignName>MODELO DE DADOS DER</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>
